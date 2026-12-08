@@ -18,6 +18,7 @@
     h1 { color: #C9A84C; font-size: 1.8rem; margin-bottom: 0.3rem; }
     .subtitle { color: #888; font-size: 0.95rem; margin-bottom: 2rem; }
     h2 { color: #C9A84C; font-size: 1.2rem; margin: 2rem 0 0.8rem; }
+    h3 { color: #fff; font-size: 1rem; margin: 1.2rem 0 0.4rem; }
     p, li { margin-bottom: 0.6rem; font-size: 0.95rem; }
     ul { padding-left: 1.5rem; }
     li { margin-bottom: 0.4rem; }
@@ -34,73 +35,305 @@
       margin-left: 0.4rem;
     }
     .section { border-top: 1px solid #222; padding-top: 1.5rem; }
+    .lang-switch { margin-bottom: 1.5rem; font-size: 0.9rem; }
     .footer { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid #222; color: #666; font-size: 0.85rem; }
-    .ar { direction: rtl; text-align: right; font-family: 'SF Arabic', 'Noto Naskh Arabic', serif; }
+    .ar { direction: rtl; text-align: right; font-family: 'SF Arabic', 'Noto Naskh Arabic', 'Geeza Pro', serif; }
+    .ar ul { padding-left: 0; padding-right: 1.5rem; }
+    .ar .badge { margin-left: 0; margin-right: 0.4rem; }
+    #ar { margin-top: 4rem; border-top: 2px solid #C9A84C; padding-top: 2rem; }
   </style>
 </head>
 <body>
 
+
+<!-- ═══════════════════════════ ENGLISH ═══════════════════════════ -->
+<div id="en">
+
   <h1>Privacy Policy</h1>
-  <p class="subtitle">Sirat — صراط &nbsp;|&nbsp; Last updated: May 2026</p>
+  <p class="subtitle">Sirat — صراط &nbsp;|&nbsp; Effective date: 8 December 2026</p>
+  <p class="lang-switch"><a href="#ar">العربية ↓</a></p>
 
-  <p>Sirat is a Quran memorisation, recitation and learning app. We are committed to protecting your privacy. This policy explains what data the app accesses, how it is used, and what is <strong>never</strong> collected.</p>
+  <p>Sirat is a Quran reading, memorisation, recitation and worship app for iPhone and Android. This policy explains, feature by feature, what data the app keeps on your phone, what it sends over the internet, to which kinds of recipients, why, and for how long. "We" means the developer of Sirat. If anything here is unclear, write to us at the address in section 18.</p>
 
-  <h2 class="section">1. Data We Do NOT Collect</h2>
+  <h2 class="section">1. Summary</h2>
   <ul>
-    <li><strong>No account required</strong> — Sirat does not ask you to create an account, sign in, or provide an email address.</li>
-    <li><strong>No personal data</strong> — We do not collect your name, phone number, contacts, photos, or any personally identifiable information.</li>
-    <li><strong>No tracking or analytics</strong> — We do not use advertising trackers, third-party analytics SDKs, or behavioural profiling.</li>
-    <li><strong>No audio recordings stored</strong> — When you use the recitation feature, your voice is processed <strong>entirely on your device</strong>. No audio is sent to any server, stored, or shared.</li>
+    <li><strong>You can use Sirat without an account.</strong> Your reading, memorisation progress, bookmarks and settings are stored on your phone.</li>
+    <li><strong>Signing in is optional.</strong> If you sign in with Apple or Google, your progress is saved to our server so you can restore it on another phone, and you can join group khatmahs and invite friends. We do not store your email address. You can delete the account and its server data at any time from the app.</li>
+    <li><strong>Usage statistics</strong> are sent by default, tied to a random install identifier. They are not linked to your name or your account. You can turn them off in Settings.</li>
+    <li><strong>Crash reports</strong> go to a crash-reporting service so we can fix bugs. They are cleaned of location and other details, and you can turn them off in Settings.</li>
+    <li><strong>Some features use outside services</strong>: the AI Islamic Guide sends your questions to an AI service provider, but only after you agree in the app; finding your city name uses map services, which receive only an approximate position; audio and text are downloaded from public Quran servers.</li>
+    <li><strong>No advertising.</strong> We do not show ads, do not use advertising identifiers, do not track you across other apps or websites, and do not sell your data.</li>
   </ul>
 
-  <h2 class="section">2. On-Device Processing <span class="badge">Local Only</span></h2>
-  <p>All core features run entirely on your device:</p>
+  <h2 class="section">2. Data that stays on your phone <span class="badge">Local</span></h2>
+  <p>Unless you sign in (section 3), the following is stored only in the app's storage on your phone: reading and memorisation progress, «My Mushaf» map, review schedules, streaks, goals, khatmahs, tasbih counts, Ramadan and Shawwal checklists, bookmarks, search history, AI Guide chat history and your AI Guide consent choice, your saved location and prayer settings, and app preferences. The app also keeps a local log of app events and errors, which you can view, export or clear in Settings → Statistics. This local data is removed if you use Settings → Data Management → Delete all data, or uninstall the app.</p>
+
+  <h2 class="section">3. Optional account and sync</h2>
+  <h3>What we receive and store</h3>
+  <p>When you sign in with Apple or Google, the app sends us a sign-in token from Apple or Google. Our server, run by our cloud hosting provider, checks it and stores:</p>
   <ul>
-    <li><strong>Recitation AI</strong> — Speech recognition uses an on-device model. Your voice never leaves your phone.</li>
-    <li><strong>Memorisation progress</strong> — Stored locally in your device's storage. Not synced to any server.</li>
-    <li><strong>Bookmarks, settings, streaks</strong> — All saved locally on your device.</li>
+    <li>the sign-in provider (Apple or Google) and the account identifier that provider gives for you;</li>
+    <li>your name, if the provider shares it (Google profile name, or the name you allow Apple to share);</li>
+    <li>when the account was created and last used, and whether you last used it on iPhone or Android;</li>
+    <li>the days on which your app synced (used for the invite programme, section 5).</li>
+  </ul>
+  <p>We do <strong>not</strong> store your email address, in any form, even if the sign-in token contains it. We do not store your IP address or device model with your account, and we do not link your account to the usage statistics install identifier (section 6).</p>
+  <h3>What is synced</h3>
+  <p>While you are signed in, the app uploads a copy of your progress so it can be restored on another phone: streaks and daily activity counts, goals, points, levels and achievements, read pages and completed surahs, pages read per day, khatmahs and reading plans, memorisation status of pages, «My Mushaf» progress, memorisation journey, quiz mastery, revision history and review schedules, tasbih counts, Ramadan night and Shawwal fasting checklists, bookmarks, audio preferences and app language. It does <strong>not</strong> include your location, prayer settings, AI Guide conversations, search history or subscription status.</p>
+  <p>This information concerns your religious practice. We use it only to keep your progress in sync and to run the features you choose (groups, invites). We never use it for advertising and never share it except as described in sections 4 and 5.</p>
+  <h3>Signing out and deleting</h3>
+  <p>Signing out only removes the sign-in from your phone. To delete the account, go to <strong>Settings → Account → Delete account</strong>. This immediately deletes from our server your account record, synced progress, invite code and invite records, activity days, group memberships and progress, and <strong>every group you created; such a group is deleted for all its members</strong>. Progress on your phone stays until you delete it there. If you cannot use the app, email us (section 18). Because we keep no email address, we may ask for details that let us identify the account (for example, the sign-in provider and roughly when you created it). See also our <a href="https://tornado20092008.github.io/sirat-support/delete-account.html">account deletion page</a>.</p>
+
+  <h2 class="section">4. Group khatmah</h2>
+  <p>Signed-in users can create or join a group with a short invite code. When you create or join a group you choose a display name for that group. <strong>Every member of the group can see</strong> the group's name and, for each member, their chosen display name and reading figures: pages read today, pages read per day over the last 14 days, total pages, completed khatmahs and streak. Your Apple/Google name is not shown. Anyone who has the invite code can join (up to 40 members), so share it only with people you trust. Leaving a group deletes your progress in it; the group is deleted when its creator deletes it, the creator deletes their account, or the last member leaves.</p>
+  <p><strong>Global Ummah Khatmah.</strong> While you are signed in, our server keeps two numbers for your account, worked out from your synced progress: your total pages read and your pages read today. Sirat shows everyone only the sum for all readers (and how many readers take part); your own numbers are shown only to you and never with your name. They are deleted with your account.</p>
+
+  <h2 class="section">5. Invites and referral gifts</h2>
+  <p>Signed-in users get a personal invite code, which is added to links and QR codes they share. When a friend installs Sirat and signs in, the app can link the friend to the inviter once: on Android through the app store's install referrer, on iPhone by checking the clipboard once after the friend's first sign-in for a code copied from our invite page, and only after asking the friend. We store who invited whom and whether the friend kept reading on at least three days. The inviter sees only counts, not names. Inviters who reach a milestone receive an App Store or Google Play promotional code; we keep a record that the code was given so it is not reused.</p>
+
+  <h2 class="section">6. Usage statistics <span class="badge">You can turn this off</span></h2>
+  <p>To understand which features are used and whether people come back, the app sends small usage events to our own collector, run by our cloud hosting provider (not to an analytics company). Each batch contains:</p>
+  <ul>
+    <li>a random install identifier created by the app on first launch (it is not your device's ID or an advertising ID, and it changes if you reinstall or clear the app's data);</li>
+    <li>platform (iOS or Android), app version and app language;</li>
+    <li>event names with short values, for example: app opened, session length, which screen or which surah number was opened (never the verse), share-card type, paywall views and upgrade taps, subscription started or restored with the plan name, review-prompt and sign-in-prompt steps, and some error messages shown to you.</li>
+  </ul>
+  <p>Our server adds the date and your country (a two-letter code derived from your connection). It does not store your IP address or user agent. It never receives your search terms, what you read beyond the surah number, your location, your recitations or anything you type.</p>
+  <p><strong>Not linked to your account:</strong> the app does not send the install identifier when you sign in, and our account server does not record it, so these statistics are not connected to your name or account.</p>
+  <p><strong>Retention:</strong> individual events are deleted after 90 days. A summary per install identifier (first and last day seen, platform, app version, language, country, number of events) and the list of days on which the install was active are kept to measure long-term retention.</p>
+  <p><strong>Opt out:</strong> Settings → Statistics → "Share usage data". When off, nothing more is sent and unsent events are discarded.</p>
+  <p><strong>Shared links:</strong> share cards and invites contain a link to our redirect page, which sends people to the right app store. Each visit is counted with the link's type, an invite or group code if present, iPhone/Android/other, and country. No IP address or install identifier is stored for these visits.</p>
+
+  <h2 class="section">7. Crash reports and feedback <span class="badge">You can turn this off</span></h2>
+  <p>When the app hits an error it sends a report to our crash-reporting service (servers in the European Union). A report contains the error and code location, the app version, the screen's address in the app, your device's browser identifier (user agent, which shows the system and app versions), and a short trail of recent app actions (screens opened, the names of recent app events, and the network addresses the app contacted just before the error).</p>
+  <p>Before a report leaves your phone the app removes: map coordinates and location or city-search queries from addresses and messages, the details of app events (only their names are kept), and any user, cookie or locale information. We do not attach your name, email, account or install identifier, and the app does not send your IP address; like any internet service, the crash-reporting service sees the connection's IP address when it receives a report. Reports are used only to find and fix bugs.</p>
+  <p><strong>Turn off:</strong> Settings → Statistics → "Send crash reports". When off, the app sends no automatic crash reports at all.</p>
+  <p>If you use <strong>Settings → Feedback &amp; reports</strong>, your message, and a screenshot if you choose to attach one, are sent to the same service, even if crash reports are off, because you chose to send them. The form does not ask for your name or email.</p>
+
+  <h2 class="section">8. AI Islamic Guide</h2>
+  <p>Before your first question, the Guide asks for your consent. If you agree, the app sends your question and up to the last ten messages of the conversation, through our server, to an <strong>external AI service provider</strong>, which generates the answer. Nothing is sent if you choose "Not now", and you can review or withdraw your consent in Settings → Islamic Assistant. Our server does not store the conversation; it uses your IP address only for a short time, in memory, to limit requests per minute. The AI service provider processes the text to produce the answer under its own terms; we do not control how long it keeps requests. Please do not include personal or sensitive details in your questions. Your conversation history is saved on your phone, and you can clear it in the Guide. The built-in Ramadan rulings are answered on your phone without sending anything.</p>
+
+  <h2 class="section">9. Recitation checking and voice search (microphone)</h2>
+  <ul>
+    <li>Recitation checking and voice search use speech recognition on your phone. On Android, recitation checking uses a speech model that the app downloads once through the app store and runs on your phone.</li>
+    <li>Where the app uses your phone's built-in speech recognition, on some devices the audio may be processed by the phone's operating-system provider under that provider's privacy policy.</li>
+    <li>Sirat does not receive, store or share your audio. "Record myself" recordings stay on your phone unless you choose to share them.</li>
   </ul>
 
-  <h2 class="section">3. Permissions We Request</h2>
-  <p>The app requests only the permissions it needs. You can deny any of them — the rest of the app still works.</p>
+  <h2 class="section">10. Location, prayer times and qibla</h2>
   <ul>
-    <li><strong>Microphone</strong> — Used for Quran recitation practice. Audio is processed on-device and never recorded or transmitted.</li>
-    <li><strong>Location (optional)</strong> — Used only to calculate prayer times and Qibla direction. Your location is not stored or sent anywhere.</li>
-    <li><strong>Internet</strong> — Used to stream Quran audio recitations from public servers, download the AI model on first use (Android), and fetch optional content. No personal data is sent.</li>
-    <li><strong>Motion sensors (iOS)</strong> — Used for the Qibla compass feature only.</li>
-    <li><strong>Notifications (optional)</strong> — Used for prayer time reminders and memorisation reminders if you enable them.</li>
+    <li><strong>Prayer times are calculated on your phone</strong> from your exact position. Your saved location is stored on your phone and is not synced to your account.</li>
+    <li>To show the name of your city, the app sends a <strong>rounded position (about 1 km)</strong> to a map/geocoding service, and to a second one if the first fails. Your exact coordinates are not sent.</li>
+    <li>If location permission is off or no position is found, the app asks an IP-location service for your approximate city based on your internet connection; no coordinates are sent.</li>
+    <li>If you search for a city by name, the text you type is sent to a geocoding service.</li>
+    <li>The qibla compass uses your phone's motion and compass sensors on the device.</li>
+  </ul>
+  <p>We do not store your location on our servers. These services receive your request and IP address and handle them under their own policies.</p>
+
+  <h2 class="section">11. Other things the app does</h2>
+  <ul>
+    <li><strong>Notifications</strong> (prayer times, azan, reminders) are scheduled on your phone. The app does not register for push notifications or send a notification token to any server.</li>
+    <li><strong>Purchases</strong> are handled by Apple or Google; we never see your payment details. The app keeps your plan and expiry date on your phone and, if statistics are on, reports that a subscription started or was restored (section 6).</li>
+    <li><strong>Content downloads:</strong> Quran audio, azan sounds, radio streams, fonts and some texts are downloaded from public Quran and audio servers and from our own servers. As with any download, these servers see your IP address and basic request information. The scholars and sources of the religious texts are credited in the app's Sources panel.</li>
+    <li><strong>App store review prompts</strong> are shown by Apple or Google's own review dialog.</li>
   </ul>
 
-  <h2 class="section">4. Network Requests</h2>
-  <p>The app connects to the internet only for:</p>
+  <h2 class="section">12. Your choices, rights and deletion</h2>
   <ul>
-    <li>Streaming Quran audio from public recitation servers</li>
-    <li>One-time AI model download on Android (cached locally after first use)</li>
-    <li>Crash reporting via Sentry (anonymous — no personal identifiers)</li>
+    <li><strong>Export</strong> your on-phone data: Settings → Data Management → Export (a backup file you keep). <strong>Import</strong> restores it. The backup does not contain your sign-in session or account credentials; sign in again on the new phone.</li>
+    <li><strong>Delete on-phone data:</strong> Settings → Data Management → Delete all data, or uninstall.</li>
+    <li><strong>Delete your account and synced data:</strong> Settings → Account → Delete account, or email us.</li>
+    <li><strong>Stop usage statistics:</strong> Settings → Statistics → Share usage data.</li>
+    <li><strong>Stop crash reports:</strong> Settings → Statistics → Send crash reports.</li>
+    <li><strong>AI Guide consent:</strong> review or withdraw it in Settings → Islamic Assistant.</li>
+    <li><strong>Leave a group</strong> at any time from the Groups screen.</li>
+    <li><strong>Location, microphone and notifications</strong> can be refused or withdrawn in your phone's settings; the rest of the app keeps working.</li>
   </ul>
-  <p>No personal data, usage patterns, or device identifiers are transmitted.</p>
+  <p>Depending on where you live (for example under the EU/UK GDPR or similar laws), you may have the right to access, correct, delete or receive a copy of your personal data, to object to or restrict its use, and to complain to your data protection authority. To use these rights, email us. Usage statistics and crash reports are not linked to your name or account, so to find them we may need the install identifier or details of the report. We base our processing on your consent (account and sync, groups, invites, AI Guide questions, location features you use), on providing the service you asked for (purchases, content), and on our legitimate interest in keeping the app working and improving it (crash reports and usage statistics, both of which you can switch off).</p>
+  <p>Our service providers may process data in countries other than yours, including the United States, the European Union and the Middle East.</p>
 
-  <h2 class="section">5. Third-Party Services</h2>
+  <h2 class="section">13. Retention at a glance</h2>
   <ul>
-    <li><strong>Sentry</strong> (crash reporting) — Receives anonymous crash logs to help us fix bugs. No personal data is included. <a href="https://sentry.io/privacy/">Sentry Privacy Policy</a></li>
+    <li>Account, synced progress, invites, groups: until you delete them or the account.</li>
+    <li>Usage events: 90 days; per-install summaries and active days: kept for long-term statistics.</li>
+    <li>Shared-link visits: 90 days.</li>
+    <li>Crash reports and feedback: kept by the crash-reporting service for the retention period of our plan, then deleted automatically.</li>
+    <li>AI Guide questions: not stored by us; the AI service provider's retention is set by its own terms.</li>
+    <li>On-phone data: until you delete it or uninstall the app.</li>
   </ul>
-  <p>We do not use any advertising networks, analytics platforms, or social media SDKs.</p>
 
-  <h2 class="section">6. Children's Privacy</h2>
-  <p>Sirat does not collect any personal data from any user, including children. The app is safe for all ages.</p>
+  <h2 class="section">14. Categories of recipients</h2>
+  <ul>
+    <li><strong>Cloud hosting provider</strong> — runs our servers and databases (accounts, sync, groups, invites, usage statistics, the AI Guide relay, audio files).</li>
+    <li><strong>Crash-reporting service</strong> — crash reports (if on) and feedback you send.</li>
+    <li><strong>AI service provider</strong> — generates AI Guide answers, only after your consent.</li>
+    <li><strong>Map and geocoding services</strong> — city names from a rounded position or from the text you search.</li>
+    <li><strong>IP-location services</strong> — approximate city from your connection when your phone's location is unavailable.</li>
+    <li><strong>App stores and sign-in providers (Apple, Google)</strong> — sign-in, in-app purchases, app distribution, the Android speech-model download and install referrer.</li>
+    <li><strong>Content and audio servers</strong> — public Quran, audio and text servers listed in the app's Sources panel or used for downloads (section 11).</li>
+  </ul>
+  <p>We do not sell personal data, and we do not share it with advertisers or data brokers.</p>
 
-  <h2 class="section">7. Data Retention</h2>
-  <p>Since we do not collect personal data, there is nothing to retain or delete. All your app data lives on your device. Uninstalling the app removes all locally stored data.</p>
+  <h2 class="section">15. Children</h2>
+  <p>Sirat is a general-audience app; it is not directed at children, although families may use features such as the Qaida lessons together. The app works without an account. We do not knowingly create accounts for, or collect personal data through accounts, groups or the AI Guide from, children under 13 (or the minimum age of digital consent where they live, such as 16 in some EU countries) without a parent's consent. A parent who believes a child has signed in can delete the account in Settings → Account or ask us to delete it.</p>
 
-  <h2 class="section">8. Changes to This Policy</h2>
-  <p>If we update this policy, we will revise the "Last updated" date above. Continued use of the app after changes constitutes acceptance of the updated policy.</p>
+  <h2 class="section">16. Security</h2>
+  <p>All connections from the app to our servers use HTTPS. Sign-in tokens from Apple and Google are verified on the server; your session is a signed token valid for up to 90 days, renewed while you use the app. The session is never included in a backup export file, and importing a backup never signs anyone in. Server databases are accessible only to the developer. No system is perfectly secure; if we learn of a breach that affects you, we will inform you as the law requires.</p>
 
-  <h2 class="section">9. Contact</h2>
-  <p>If you have questions about this privacy policy, contact us at:</p>
+  <h2 class="section">17. Changes to this policy</h2>
+  <p>When the app's data practices change, we update this page and its effective date before or when the new version is released. For significant changes we will also tell you in the app.</p>
+
+  <h2 class="section">18. Contact</h2>
+  <p>Questions, requests or complaints about privacy:</p>
   <p><strong>sirat.quran.app@gmail.com</strong></p>
 
+</div>
+
+<!-- ═══════════════════════════ ARABIC ═══════════════════════════ -->
+<div id="ar" class="ar" lang="ar" dir="rtl">
+
+  <h1>سياسة الخصوصية</h1>
+  <p class="subtitle">صراط — Sirat &nbsp;|&nbsp; تاريخ السريان: ٨ ديسمبر ٢٠٢٦</p>
+  <p class="lang-switch"><a href="#en">English ↑</a></p>
+
+  <p>صراط تطبيق لقراءة القرآن الكريم وحفظه وتلاوته وللعبادات اليومية على آيفون وأندرويد. تشرح هذه السياسة، ميزةً ميزة، ما يحفظه التطبيق على هاتفك، وما يرسله عبر الإنترنت، وإلى أي فئات من الجهات، ولماذا، وإلى متى. «نحن» تعني مطوّر تطبيق صراط. إن لم يتضح لك شيء هنا فراسلنا على العنوان في البند ١٨.</p>
+
+  <h2 class="section">١. باختصار</h2>
+  <ul>
+    <li><strong>يمكنك استخدام صراط دون حساب.</strong> تقدّمك في القراءة والحفظ وعلاماتك المرجعية وإعداداتك محفوظة على هاتفك.</li>
+    <li><strong>تسجيل الدخول اختياري.</strong> إذا سجّلت الدخول عبر Apple أو Google يُحفظ تقدّمك على خادمنا لتستعيده على هاتف آخر، ويمكنك الانضمام إلى الختمات الجماعية ودعوة أصدقائك. لا نحفظ بريدك الإلكتروني. ويمكنك حذف الحساب وبياناته من الخادم في أي وقت من داخل التطبيق.</li>
+    <li><strong>إحصاءات الاستخدام</strong> تُرسَل افتراضيًا مرتبطةً بمعرّف عشوائي للتثبيت، وهي غير مرتبطة باسمك ولا بحسابك، ويمكنك إيقافها من الإعدادات.</li>
+    <li><strong>تقارير الأعطال</strong> تُرسَل إلى خدمة تقارير الأعطال لنصلح المشكلات، بعد تنقيتها من الموقع وغيره من التفاصيل، ويمكنك إيقافها من الإعدادات.</li>
+    <li><strong>بعض الميزات تستعين بخدمات خارجية</strong>: المرشد الإسلامي يرسل أسئلتك إلى مزوّد خدمة ذكاء اصطناعي بعد موافقتك داخل التطبيق فقط، ومعرفة اسم مدينتك تستعين بخدمات خرائط لا تستلم إلا موقعًا تقريبيًا، والتلاوات والنصوص تُنزَّل من خوادم قرآنية عامة.</li>
+    <li><strong>لا إعلانات.</strong> لا نعرض إعلانات، ولا نستخدم معرّفات الإعلانات، ولا نتتبّعك عبر التطبيقات أو المواقع الأخرى، ولا نبيع بياناتك.</li>
+  </ul>
+
+  <h2 class="section">٢. بيانات تبقى على هاتفك <span class="badge">محلي</span></h2>
+  <p>ما لم تسجّل الدخول (البند ٣)، تُحفظ البيانات التالية في مساحة التطبيق على هاتفك فقط: تقدّم القراءة والحفظ، وخريطة «مصحفي»، وجداول المراجعة، وسلاسل الأيام المتتالية، والأهداف، والختمات، وعدّادات التسبيح، وقوائم ليالي رمضان وصيام شوال، والعلامات المرجعية، وسجلّ البحث، وسجلّ محادثات المرشد الإسلامي واختيارك بشأن الموافقة عليه، وموقعك المحفوظ وإعدادات الصلاة، وتفضيلات التطبيق. ويحتفظ التطبيق أيضًا بسجلّ محلي لأحداث الاستخدام والأخطاء يمكنك عرضه أو تصديره أو مسحه من الإعدادات ← الإحصائيات. تُحذف هذه البيانات المحلية إذا اخترت الإعدادات ← إدارة البيانات ← حذف جميع البيانات، أو إذا حذفت التطبيق.</p>
+
+  <h2 class="section">٣. الحساب الاختياري والمزامنة</h2>
+  <h3>ما الذي نستلمه ونحفظه</h3>
+  <p>عند تسجيل الدخول عبر Apple أو Google يرسل التطبيق إلينا رمز دخول صادرًا من Apple أو Google. يتحقق منه خادمنا، الذي يشغّله مزوّد الاستضافة السحابية لدينا، ثم يحفظ:</p>
+  <ul>
+    <li>مزوّد الدخول (Apple أو Google) والمعرّف الذي يعطيه ذلك المزوّد لحسابك؛</li>
+    <li>اسمك إن شاركه المزوّد (اسم ملفك في Google، أو الاسم الذي تسمح لـ Apple بمشاركته)؛</li>
+    <li>وقت إنشاء الحساب وآخر استخدام له، وهل كان آخر استخدام من آيفون أو أندرويد؛</li>
+    <li>الأيام التي تمت فيها مزامنة تطبيقك (تُستخدم لبرنامج الدعوات، البند ٥).</li>
+  </ul>
+  <p><strong>لا</strong> نحفظ بريدك الإلكتروني بأي صورة، حتى لو تضمّنه رمز الدخول. ولا نحفظ عنوان IP ولا طراز جهازك مع حسابك، ولا نربط حسابك بمعرّف التثبيت الخاص بإحصاءات الاستخدام (البند ٦).</p>
+  <h3>ما الذي تتم مزامنته</h3>
+  <p>ما دمت مسجّل الدخول يرفع التطبيق نسخة من تقدّمك لتستعيدها على هاتف آخر: سلاسل الأيام وأعداد النشاط اليومية، والأهداف، والنقاط والمستويات والإنجازات، والصفحات المقروءة والسور المكتملة، والصفحات المقروءة في كل يوم، والختمات وخطط القراءة، وحالة حفظ الصفحات، وتقدّم «مصحفي»، ورحلة الحفظ، وإتقان الاختبارات، وسجلّ المراجعة وجداولها، وعدّادات التسبيح، وقوائم ليالي رمضان وصيام شوال، والعلامات المرجعية، وتفضيلات الصوت، ولغة التطبيق. ولا تشمل المزامنة موقعك، ولا إعدادات الصلاة، ولا محادثات المرشد الإسلامي، ولا سجلّ البحث، ولا حالة اشتراكك.</p>
+  <p>هذه المعلومات تتعلق بعبادتك. لا نستخدمها إلا لمزامنة تقدّمك وتشغيل الميزات التي تختارها (المجموعات والدعوات)، ولا نستخدمها للإعلانات أبدًا، ولا نشاركها إلا كما هو موضّح في البندين ٤ و٥.</p>
+  <h3>تسجيل الخروج والحذف</h3>
+  <p>تسجيل الخروج يزيل الدخول من هاتفك فقط. لحذف الحساب اذهب إلى <strong>الإعدادات ← الحساب ← حذف الحساب</strong>. يحذف ذلك فورًا من خادمنا: سجلّ حسابك، وتقدّمك المُزامَن، ورمز دعوتك وسجلّات الدعوات، وأيام النشاط، وعضويتك في المجموعات وتقدّمك فيها، و<strong>كل مجموعة أنشأتها أنت، فتُحذف عند جميع أعضائها</strong>. يبقى التقدّم الموجود على هاتفك حتى تحذفه منه. إن لم تستطع استخدام التطبيق فراسلنا (البند ١٨)، ولأننا لا نحفظ أي بريد إلكتروني فقد نسألك عن تفاصيل تساعدنا على تحديد الحساب (مثل مزوّد الدخول ووقت إنشائه تقريبًا). وانظر أيضًا <a href="https://tornado20092008.github.io/sirat-support/delete-account.html">صفحة حذف الحساب</a>.</p>
+
+  <h2 class="section">٤. الختمة الجماعية</h2>
+  <p>يمكن للمستخدم المسجّل إنشاء مجموعة أو الانضمام إليها برمز دعوة قصير، ويختار عند ذلك اسمًا يظهر به في تلك المجموعة. <strong>يرى كل أعضاء المجموعة</strong> اسم المجموعة، ولكل عضو: الاسم الذي اختاره وأرقام قراءته، أي صفحات اليوم، والصفحات في كل يوم من آخر ١٤ يومًا، ومجموع الصفحات، والختمات المكتملة، وسلسلة الأيام. لا يظهر اسمك في Apple/Google. يستطيع كل من لديه رمز الدعوة الانضمام (حتى ٤٠ عضوًا)، فلا تشاركه إلا مع من تثق بهم. مغادرة المجموعة تحذف تقدّمك فيها، وتُحذف المجموعة إذا حذفها منشئها، أو حذف منشئها حسابه، أو غادرها آخر أعضائها.</p>
+  <p><strong>ختمة الأمة المشتركة.</strong> ما دمت مسجّلًا، يحفظ خادمنا رقمين لحسابك محسوبين من تقدّمك المتزامن: مجموع الصفحات التي قرأتها، وصفحات اليوم. لا يعرض صراط للناس إلا المجموع لكل القرّاء (وعدد القرّاء المشاركين)؛ أمّا أرقامك فلا تظهر إلا لك، ولا تُعرض مع اسمك أبدًا. وتُحذف مع حسابك.</p>
+
+  <h2 class="section">٥. الدعوات وهدايا الإحالة</h2>
+  <p>لكل مستخدم مسجّل رمز دعوة شخصي يُضاف إلى الروابط ورموز QR التي يشاركها. عندما يثبّت صديق تطبيق صراط ويسجّل الدخول يمكن للتطبيق ربطه بمن دعاه مرة واحدة: على أندرويد عبر بيانات الإحالة من متجر التطبيقات، وعلى آيفون بفحص الحافظة مرة واحدة بعد أول تسجيل دخول بحثًا عن رمز منسوخ من صفحة الدعوة، ولا يُطبَّق إلا بعد سؤال الصديق. نحفظ من دعا مَن، وهل واصل الصديق القراءة ثلاثة أيام على الأقل. يرى صاحب الدعوة الأعداد فقط لا الأسماء. ومن يبلغ عددًا معيّنًا من الدعوات يحصل على رمز عرض ترويجي من App Store أو Google Play، ونحتفظ بما يثبت أن الرمز صُرف كي لا يُعاد استخدامه.</p>
+
+  <h2 class="section">٦. إحصاءات الاستخدام <span class="badge">يمكنك إيقافها</span></h2>
+  <p>لنعرف أي الميزات تُستخدم وهل يعود الناس إلى التطبيق، يرسل التطبيق أحداث استخدام صغيرة إلى خادم الإحصاءات الخاص بنا لدى مزوّد الاستضافة السحابية (لا إلى شركة تحليلات). تحتوي كل دفعة على:</p>
+  <ul>
+    <li>معرّف عشوائي ينشئه التطبيق عند أول تشغيل (ليس معرّف جهازك ولا معرّفًا إعلانيًا، ويتغيّر إذا أعدت التثبيت أو مسحت بيانات التطبيق)؛</li>
+    <li>المنصّة (iOS أو أندرويد) وإصدار التطبيق ولغته؛</li>
+    <li>أسماء أحداث مع قيم قصيرة، مثل: فتح التطبيق، ومدة الجلسة، والشاشة التي فُتحت أو رقم السورة (لا الآية أبدًا)، ونوع بطاقة المشاركة، ومشاهدة صفحة الاشتراك والضغط على الترقية، وبدء الاشتراك أو استعادته مع اسم الباقة، وخطوات طلب التقييم وطلب تسجيل الدخول، وبعض رسائل الخطأ التي ظهرت لك.</li>
+  </ul>
+  <p>يضيف خادمنا التاريخ وبلدك (رمز من حرفين يُستنتج من اتصالك)، ولا يحفظ عنوان IP ولا معرّف المتصفح. ولا يستلم أبدًا ما تبحث عنه، ولا ما تقرؤه أبعد من رقم السورة، ولا موقعك، ولا تلاوتك، ولا أي نص تكتبه.</p>
+  <p><strong>غير مرتبطة بحسابك:</strong> لا يرسل التطبيق معرّف التثبيت عند تسجيل الدخول، ولا يسجّله خادم الحسابات، فلا تتصل هذه الإحصاءات باسمك ولا بحسابك.</p>
+  <p><strong>مدة الحفظ:</strong> تُحذف الأحداث الفردية بعد ٩٠ يومًا. ونحتفظ بملخّص لكل معرّف تثبيت (أول يوم وآخر يوم ظهر فيه، والمنصّة، والإصدار، واللغة، والبلد، وعدد الأحداث) وبقائمة الأيام التي نشط فيها، لقياس الاستمرار على المدى الطويل.</p>
+  <p><strong>الإيقاف:</strong> الإعدادات ← الإحصائيات ← «مشاركة بيانات الاستخدام». عند الإيقاف لا يُرسل شيء بعد ذلك وتُحذف الأحداث التي لم تُرسل.</p>
+  <p><strong>الروابط المشارَكة:</strong> تحتوي بطاقات المشاركة والدعوات على رابط إلى صفحة تحويل توجّه الزائر إلى متجر التطبيقات المناسب. تُحسب كل زيارة مع نوع الرابط، ورمز الدعوة أو المجموعة إن وُجد، ونوع الجهاز (آيفون/أندرويد/غيرهما)، والبلد. ولا نحفظ عنوان IP ولا معرّف تثبيت لهذه الزيارات.</p>
+
+  <h2 class="section">٧. تقارير الأعطال والملاحظات <span class="badge">يمكنك إيقافها</span></h2>
+  <p>عندما يقع خطأ في التطبيق يُرسَل تقرير إلى خدمة تقارير الأعطال لدينا (خوادم في الاتحاد الأوروبي). يحتوي التقرير على الخطأ وموضعه في الشيفرة، وإصدار التطبيق، وعنوان الشاشة داخل التطبيق، ومعرّف المتصفح في جهازك (user agent، ويُظهر إصدار النظام والتطبيق)، وأثرًا قصيرًا لآخر ما جرى في التطبيق (الشاشات المفتوحة، وأسماء أحداث الاستخدام الأخيرة، وعناوين الشبكة التي اتصل بها التطبيق قبل الخطأ مباشرة).</p>
+  <p>قبل أن يغادر التقرير هاتفك يحذف التطبيق منه: إحداثيات الخريطة وعبارات البحث عن الموقع أو المدينة من العناوين والرسائل، وتفاصيل أحداث الاستخدام (تبقى أسماؤها فقط)، وأي معلومات عن المستخدم أو ملفات تعريف الارتباط أو اللغة والمنطقة. لا نرفق اسمك ولا بريدك ولا حسابك ولا معرّف التثبيت، ولا يرسل التطبيق عنوان IP؛ ومع ذلك ترى خدمة تقارير الأعطال، كأي خدمة على الإنترنت، عنوان IP للاتصال عند استلام التقرير. ولا تُستخدم التقارير إلا لاكتشاف الأخطاء وإصلاحها.</p>
+  <p><strong>الإيقاف:</strong> الإعدادات ← الإحصائيات ← «إرسال تقارير الأعطال». عند الإيقاف لا يرسل التطبيق أي تقرير أعطال تلقائي.</p>
+  <p>وإذا استخدمت <strong>الإعدادات ← الاقتراحات والبلاغات</strong> تُرسل رسالتك، ولقطة الشاشة إن اخترت إرفاقها، إلى الخدمة نفسها حتى لو كانت تقارير الأعطال موقوفة، لأنك اخترت إرسالها. ولا يطلب النموذج اسمك ولا بريدك.</p>
+
+  <h2 class="section">٨. المرشد الإسلامي بالذكاء الاصطناعي</h2>
+  <p>قبل سؤالك الأول يطلب المرشد موافقتك. فإن وافقت يرسل التطبيق سؤالك وما يصل إلى آخر عشر رسائل من المحادثة، عبر خادمنا، إلى <strong>مزوّد خدمة ذكاء اصطناعي خارجي</strong> يولّد الإجابة. لا يُرسل شيء إذا اخترت «ليس الآن»، ويمكنك مراجعة موافقتك أو سحبها من الإعدادات ← المرشد الإسلامي. لا يحفظ خادمنا المحادثة، ويستخدم عنوان IP لمدة قصيرة في الذاكرة فقط لتحديد عدد الطلبات في الدقيقة. يعالج مزوّد الذكاء الاصطناعي النص لتوليد الإجابة وفق شروطه، ولا نتحكم في مدة احتفاظه بالطلبات؛ لذا لا تضمّن أسئلتك معلومات شخصية أو حساسة. يُحفظ سجلّ محادثتك على هاتفك ويمكنك مسحه من شاشة المرشد. أما أحكام الصيام المدمجة في التطبيق فتُعرض من هاتفك دون إرسال شيء.</p>
+
+  <h2 class="section">٩. تقييم التلاوة والبحث الصوتي (الميكروفون)</h2>
+  <ul>
+    <li>يستخدم تقييم التلاوة والبحث الصوتي التعرّف على الكلام في هاتفك. وعلى أندرويد يستخدم تقييم التلاوة نموذج كلام ينزّله التطبيق مرة واحدة عبر متجر التطبيقات ويعمل على هاتفك.</li>
+    <li>حين يستخدم التطبيق خدمة التعرّف على الكلام المدمجة في هاتفك، قد يعالج مزوّد نظام تشغيل الهاتف الصوت في بعض الأجهزة وفق سياسة الخصوصية الخاصة به.</li>
+    <li>لا يستلم صراط صوتك ولا يحفظه ولا يشاركه. وتسجيلات «سجّل تلاوتي» تبقى على هاتفك ما لم تختر مشاركتها.</li>
+  </ul>
+
+  <h2 class="section">١٠. الموقع ومواقيت الصلاة والقبلة</h2>
+  <ul>
+    <li><strong>تُحسب مواقيت الصلاة على هاتفك</strong> من موقعك الدقيق. ويُحفظ موقعك على هاتفك ولا تتم مزامنته مع حسابك.</li>
+    <li>لعرض اسم مدينتك يرسل التطبيق <strong>موقعًا مقرَّبًا (نحو كيلومتر واحد)</strong> إلى خدمة خرائط لتحديد الأماكن، وإلى خدمة ثانية إن تعذّرت الأولى. ولا تُرسل إحداثياتك الدقيقة.</li>
+    <li>إذا كان إذن الموقع مغلقًا أو لم يُعثر على موقع، يسأل التطبيق خدمة لتحديد الموقع من عنوان IP عن مدينتك التقريبية بحسب اتصالك بالإنترنت، دون إرسال أي إحداثيات.</li>
+    <li>إذا بحثت عن مدينة باسمها يُرسل النص الذي تكتبه إلى خدمة لتحديد الأماكن.</li>
+    <li>تعمل بوصلة القبلة بحسّاسات الحركة والبوصلة في هاتفك على الجهاز نفسه.</li>
+  </ul>
+  <p>لا نحفظ موقعك على خوادمنا. وتستلم هذه الخدمات طلبك وعنوان IP وتتعامل معهما وفق سياساتها.</p>
+
+  <h2 class="section">١١. أمور أخرى يقوم بها التطبيق</h2>
+  <ul>
+    <li><strong>الإشعارات</strong> (مواقيت الصلاة والأذان والتذكيرات) تُجدوَل على هاتفك، ولا يسجّل التطبيق للإشعارات الفورية ولا يرسل رمز إشعارات إلى أي خادم.</li>
+    <li><strong>المشتريات</strong> تتولاها Apple أو Google، ولا نرى بيانات الدفع أبدًا. يحفظ التطبيق باقتك وتاريخ انتهائها على هاتفك، وإن كانت الإحصاءات مفعّلة يُبلغ ببدء الاشتراك أو استعادته (البند ٦).</li>
+    <li><strong>تنزيل المحتوى:</strong> تُنزَّل التلاوات وأصوات الأذان والإذاعات والخطوط وبعض النصوص من خوادم قرآنية وصوتية عامة ومن خوادمنا. وكما في أي تنزيل، ترى هذه الخوادم عنوان IP ومعلومات الطلب الأساسية. والعلماء والمصادر التي نُقلت عنها النصوص الدينية مذكورون في قسم المصادر داخل التطبيق.</li>
+    <li><strong>طلب تقييم التطبيق</strong> يُعرض عبر نافذة التقييم الخاصة بـ Apple أو Google.</li>
+  </ul>
+
+  <h2 class="section">١٢. خياراتك وحقوقك والحذف</h2>
+  <ul>
+    <li><strong>تصدير</strong> بياناتك المحفوظة على الهاتف: الإعدادات ← إدارة البيانات ← تصدير (ملف نسخة احتياطية تحتفظ به)، و<strong>الاستيراد</strong> يستعيدها. لا تحتوي النسخة الاحتياطية جلسة الدخول ولا بيانات اعتماد الحساب؛ سجّل الدخول من جديد على الهاتف الجديد.</li>
+    <li><strong>حذف البيانات من الهاتف:</strong> الإعدادات ← إدارة البيانات ← حذف جميع البيانات، أو حذف التطبيق.</li>
+    <li><strong>حذف حسابك وبياناتك المُزامَنة:</strong> الإعدادات ← الحساب ← حذف الحساب، أو راسلنا.</li>
+    <li><strong>إيقاف إحصاءات الاستخدام:</strong> الإعدادات ← الإحصائيات ← مشاركة بيانات الاستخدام.</li>
+    <li><strong>إيقاف تقارير الأعطال:</strong> الإعدادات ← الإحصائيات ← إرسال تقارير الأعطال.</li>
+    <li><strong>موافقة المرشد الإسلامي:</strong> راجعها أو اسحبها من الإعدادات ← المرشد الإسلامي.</li>
+    <li><strong>مغادرة أي مجموعة</strong> في أي وقت من شاشة المجموعات.</li>
+    <li><strong>الموقع والميكروفون والإشعارات</strong> يمكنك رفضها أو سحبها من إعدادات هاتفك، ويبقى باقي التطبيق يعمل.</li>
+  </ul>
+  <p>بحسب مكان إقامتك (مثلًا وفق اللائحة الأوروبية العامة لحماية البيانات GDPR أو قوانين مشابهة) قد يكون لك حق الاطلاع على بياناتك الشخصية وتصحيحها وحذفها والحصول على نسخة منها، والاعتراض على استخدامها أو تقييده، وتقديم شكوى إلى سلطة حماية البيانات. لممارسة هذه الحقوق راسلنا. إحصاءات الاستخدام وتقارير الأعطال غير مرتبطة باسمك ولا بحسابك، فقد نحتاج إلى معرّف التثبيت أو تفاصيل التقرير للعثور عليها. نعالج البيانات بناءً على موافقتك (الحساب والمزامنة، والمجموعات، والدعوات، وأسئلة المرشد، وميزات الموقع التي تستخدمها)، وعلى تقديم الخدمة التي طلبتها (المشتريات والمحتوى)، وعلى مصلحتنا المشروعة في إبقاء التطبيق سليمًا وتحسينه (تقارير الأعطال وإحصاءات الاستخدام، ويمكنك إيقاف كلتيهما).</p>
+  <p>قد يعالج مزوّدو الخدمة البيانات في دول غير دولتك، منها الولايات المتحدة ودول الاتحاد الأوروبي والشرق الأوسط.</p>
+
+  <h2 class="section">١٣. مدة الحفظ باختصار</h2>
+  <ul>
+    <li>الحساب والتقدّم المُزامَن والدعوات والمجموعات: حتى تحذفها أو تحذف الحساب.</li>
+    <li>أحداث الاستخدام: ٩٠ يومًا؛ ملخّصات كل تثبيت وأيام نشاطه: تُحفظ لأغراض الإحصاء طويل المدى.</li>
+    <li>زيارات الروابط المشارَكة: ٩٠ يومًا.</li>
+    <li>تقارير الأعطال والملاحظات: تحفظها خدمة تقارير الأعطال للمدة التي تحددها خطة اشتراكنا، ثم تُحذف تلقائيًا.</li>
+    <li>أسئلة المرشد الإسلامي: لا نحفظها نحن؛ ومدة احتفاظ مزوّد الذكاء الاصطناعي تحددها شروطه.</li>
+    <li>البيانات على الهاتف: حتى تحذفها أو تحذف التطبيق.</li>
+  </ul>
+
+  <h2 class="section">١٤. فئات الجهات المستلِمة</h2>
+  <ul>
+    <li><strong>مزوّد الاستضافة السحابية</strong> — يشغّل خوادمنا وقواعد بياناتنا (الحسابات، والمزامنة، والمجموعات، والدعوات، وإحصاءات الاستخدام، ووسيط المرشد الإسلامي، والملفات الصوتية).</li>
+    <li><strong>خدمة تقارير الأعطال</strong> — تقارير الأعطال (إن كانت مفعّلة) والملاحظات التي ترسلها.</li>
+    <li><strong>مزوّد خدمة الذكاء الاصطناعي</strong> — يولّد إجابات المرشد الإسلامي، بعد موافقتك فقط.</li>
+    <li><strong>خدمات الخرائط وتحديد الأماكن</strong> — أسماء المدن من موقع مقرَّب أو من النص الذي تبحث به.</li>
+    <li><strong>خدمات تحديد الموقع من عنوان IP</strong> — المدينة التقريبية من اتصالك حين يتعذّر موقع هاتفك.</li>
+    <li><strong>متاجر التطبيقات ومزوّدو تسجيل الدخول (Apple وGoogle)</strong> — تسجيل الدخول، والمشتريات داخل التطبيق، وتوزيع التطبيق، وتنزيل نموذج الكلام على أندرويد، وبيانات الإحالة.</li>
+    <li><strong>خوادم المحتوى والصوتيات</strong> — خوادم القرآن والصوتيات والنصوص العامة المذكورة في قسم المصادر داخل التطبيق أو المستخدمة للتنزيل (البند ١١).</li>
+  </ul>
+  <p>لا نبيع البيانات الشخصية، ولا نشاركها مع المعلنين أو سماسرة البيانات.</p>
+
+  <h2 class="section">١٥. الأطفال</h2>
+  <p>صراط تطبيق لعموم الجمهور وليس موجّهًا للأطفال، وإن كانت الأسر قد تستخدم معًا ميزات مثل دروس القاعدة. يعمل التطبيق دون حساب. ولا ننشئ عن علم حسابات لأطفال دون ١٣ عامًا (أو دون سن الموافقة الرقمية في بلدهم، مثل ١٦ عامًا في بعض دول الاتحاد الأوروبي) ولا نجمع منهم بيانات شخصية عبر الحسابات أو المجموعات أو المرشد الإسلامي دون موافقة وليّ الأمر. إذا علم وليّ أمر أن طفله سجّل الدخول فيمكنه حذف الحساب من الإعدادات ← الحساب أو مراسلتنا لحذفه.</p>
+
+  <h2 class="section">١٦. الأمان</h2>
+  <p>كل اتصالات التطبيق بخوادمنا تتم عبر HTTPS. تُتحقَّق رموز الدخول من Apple وGoogle على الخادم، وجلستك رمز موقّع صالح لمدة أقصاها ٩٠ يومًا ويتجدّد ما دمت تستخدم التطبيق. لا تُضمَّن الجلسة أبدًا في ملف النسخة الاحتياطية، ولا يؤدي استيراد نسخة احتياطية إلى تسجيل دخول أحد. قواعد بيانات الخادم لا يصل إليها إلا المطوّر. لا يوجد نظام آمن تمامًا، وإذا علمنا بتسريب يمسّك فسنبلغك كما يقتضي القانون.</p>
+
+  <h2 class="section">١٧. التغييرات على هذه السياسة</h2>
+  <p>عندما تتغيّر طريقة تعامل التطبيق مع البيانات نحدّث هذه الصفحة وتاريخ سريانها قبل صدور الإصدار الجديد أو عند صدوره. وفي التغييرات الجوهرية سنخبرك أيضًا داخل التطبيق.</p>
+
+  <h2 class="section">١٨. التواصل</h2>
+  <p>للأسئلة أو الطلبات أو الشكاوى المتعلقة بالخصوصية:</p>
+  <p><strong>sirat.quran.app@gmail.com</strong></p>
+
+</div>
+
   <div class="footer">
-    <p class="ar">صراط — تطبيق حفظ القرآن الكريم</p>
+    <p class="ar">صراط — تطبيق القرآن الكريم وحفظه</p>
     <p>&copy; 2026 Sirat. All rights reserved.</p>
   </div>
 
